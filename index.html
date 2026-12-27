@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZENPLAY, pemutar video untuk Windows dan Linux</title>
+<meta name="description" content="Pemutar video yang ringan dan bersih untuk Windows dan Linux. Menerjemahkan subtitle Inggris ke Indonesia tanpa internet. Gratis, tanpa iklan.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ZENPLAY">
+<meta property="og:description" content="Pemutar video ringan yang bisa menerjemahkan subtitle ke Indonesia tanpa internet. Gratis, tanpa iklan.">
+<meta property="og:url" content="https://auraxaviera.github.io/ZENPLAY/">
+<meta property="og:image" content="https://auraxaviera.github.io/ZENPLAY/gambar/bagikan.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141238">
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://auraxaviera.github.io/ZENPLAY/">
+<style>
+:root{color-scheme:dark;--malam:#121030;--dalam:#0d0b24;--kabut:#1c1945;--teks:#f3f2fb;--pudar:#b9b5dc;--garis:#ffffff1f;--ungu:#a9a7ff;--persik:#ffc9a3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--malam);color:var(--teks);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Segoe UI Variable Display","Segoe UI",Inter,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6.4vw,76px);font-weight:700}
+h2{font-size:clamp(30px,4vw,48px);font-weight:650}
+h3{font-size:21px;font-weight:650;line-height:1.25;letter-spacing:-.01em}
+p{margin:0;max-width:62ch;text-wrap:pretty}
+a{color:var(--ungu)}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--persik);outline-offset:3px;border-radius:8px}
+.lebar{width:min(1180px,100% - 40px);margin-inline:auto}
+.pudar{color:var(--pudar)}
+header{position:sticky;top:0;z-index:5;background:#141238f2;border-bottom:1px solid var(--garis)}
+header .lebar{display:flex;align-items:center;gap:28px;height:64px}
+.merek{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--teks);text-decoration:none;font-size:18px;margin-right:auto}
+.merek img{width:32px;height:32px}
+header nav{display:flex;gap:26px}
+header nav a{color:var(--pudar);text-decoration:none;font-size:16px;padding:10px 0}
+header nav a:hover{color:var(--teks)}
+.tombol{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border-radius:26px;background:var(--teks);color:#17143c;font-weight:650;text-decoration:none;transition:transform .15s}
+.tombol:hover{background:#fff}.tombol:active{transform:scale(.97)}
+.tombol.kecil{min-height:44px;padding:6px 20px;font-size:16px}
+.tombol.sepi{background:#ffffff1a;color:var(--teks);border:1px solid #ffffff33}.tombol.sepi:hover{background:#ffffff2b}
+.poster{background:linear-gradient(#141238b3,#14123800 78%),var(--malam) url(gambar/senja.webp) center 0/cover no-repeat;text-align:center;padding:clamp(56px,8vw,104px) 0 0;position:relative}
+.poster p{margin:20px auto 30px;font-size:clamp(18px,1.7vw,21px);max-width:46ch;color:#e9e4ff}
+.ajakan{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.catatan{font-size:15px;color:#d6cff2;margin-top:16px}
+.jendela{border-radius:14px;border:1px solid #ffffff2e;box-shadow:0 30px 80px #07051c99;overflow:hidden;background:#111}
+.poster .jendela{width:min(1060px,100% - 40px);margin:clamp(36px,5vw,60px) auto 0;transform:translateY(64px)}
+.bagian{padding-block:clamp(72px,9vw,128px)}
+.poster+.bagian{padding-top:clamp(140px,14vw,200px)}
+.dua{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(28px,5vw,72px);align-items:center}
+.dua.balik{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}.dua.balik>:first-child{order:2}
+.dua+.dua{margin-top:clamp(72px,9vw,120px)}
+.dua p{margin-top:18px}.dua .pudar{font-size:16px}
+.gelap{background:var(--dalam)}
+.kepala{max-width:760px;margin-bottom:clamp(32px,4vw,52px)}.kepala p{margin-top:16px;color:var(--pudar)}
+.isi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 48px;margin:0;padding:0;list-style:none}
+.isi p{margin-top:8px;color:var(--pudar);font-size:16px}
+.warna{display:grid;position:relative}.warna img{grid-area:1/1}
+.warna .terang{clip-path:inset(0 0 0 var(--batas,50%))}
+.warna::after{content:"";position:absolute;inset:0 auto 0 var(--batas,50%);width:3px;margin-left:-1px;background:#fff}
+.geser{display:block;margin:22px auto 0;width:min(420px,100%);height:44px;accent-color:var(--ungu)}
+.ukur{display:grid;gap:30px;margin:0}
+.ukur h3{margin-bottom:10px}
+.batang{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:center;font-size:16px;margin-top:8px}
+.batang div{display:flex;align-items:center;gap:12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.batang i{display:block;height:22px;border-radius:5px;background:#5c57a0;flex:none;width:calc((100% - 104px)*var(--n))}
+.batang.kita i{background:var(--persik)}.batang.kita{font-weight:650}
+.duakol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 64px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:15px 18px 15px 0;border-bottom:1px solid var(--garis)}
+thead th{color:var(--pudar);font-weight:600}tbody th{font-weight:600;width:28%}td:nth-child(2){color:var(--persik)}
+.kaki{font-size:15px;color:var(--pudar);margin-top:22px;max-width:80ch}
+.unduh{background:var(--malam) url(gambar/bulan.webp) center/cover no-repeat}
+.pilihan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pilihan>div{background:#0f1335e8;border:1px solid #ffffff26;border-radius:18px;padding:28px;display:flex;flex-direction:column;align-items:flex-start}
+.pilihan p{margin:10px 0 24px;font-size:16px;color:#ccd3f5}.pilihan .tombol{margin-top:auto;width:100%}
+code{font:15px/1.5 "Cascadia Mono",Consolas,monospace;background:#ffffff1a;padding:2px 7px;border-radius:6px}
+details{border-bottom:1px solid var(--garis)}
+summary{cursor:pointer;padding:20px 0;font-weight:650;font-size:18px}
+details p{padding-bottom:22px;color:var(--pudar)}
+footer{border-top:1px solid var(--garis);padding:36px 0 56px;font-size:15px;color:var(--pudar);background:var(--dalam)}
+footer .lebar{display:flex;gap:14px 28px;flex-wrap:wrap}footer p{flex-basis:100%;max-width:none}
+@media(max-width:860px){
+ header nav{display:none}.dua,.dua.balik,.duakol,.pilihan{grid-template-columns:minmax(0,1fr)}.dua.balik>:first-child{order:0}
+ .isi{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 28px}.poster .jendela{transform:translateY(36px)}.poster+.bagian{padding-top:112px}
+}
+@media(max-width:560px){
+ .isi{grid-template-columns:minmax(0,1fr)}.batang{grid-template-columns:82px minmax(0,1fr);gap:10px}
+ thead{display:none}tbody tr{display:block;padding:16px 0;border-bottom:1px solid var(--garis)}tbody th,td{display:block;width:auto;border:0;padding:3px 0}
+ td{padding-left:96px;position:relative}td::before{content:attr(data-l);position:absolute;left:0;color:var(--pudar)}
+ .ajakan .tombol{width:100%}.batang i{width:calc((100% - 150px)*var(--n)/.82)}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="lebar">
+ <a class="merek" href="#atas"><img src="ikon.svg" alt="" width="32" height="32">ZENPLAY</a>
+ <nav aria-label="Bagian halaman"><a href="#fitur">Fitur</a><a href="#banding">Perbandingan</a><a href="#tanya">Tanya jawab</a></nav>
+ <a class="tombol kecil" href="#unduh">Unduh</a>
+</div></header>
+
+<main id="atas">
+<section class="poster">
+ <div class="lebar">
+  <h1>Filmnya yang utama.</h1>
+  <p>ZENPLAY memutar video dan musikmu dengan ringan, lalu menyingkir. Subtitle Inggris bisa jadi bahasa Indonesia tanpa internet.</p>
+  <div class="ajakan">
+   <a class="tombol" id="utama" href="https://github.com/AuraXaviera/ZENPLAY/releases/latest/download/ZENPLAY-Pemasang.exe">Unduh untuk Windows</a>
+   <a class="tombol sepi" id="lain" href="https://github.com/AuraXaviera/ZENPLAY/releases/latest/download/ZENPLAY-Linux.zip">Unduh untuk Linux</a>
+  </div>
+  <p class="catatan">Versi 0.5.4. Gratis, tanpa iklan, tanpa akun.</p>
+ </div>
+ <div class="jendela"><img src="gambar/utama.webp" width="1920" height="1080" alt="ZENPLAY memutar film pemandangan senja, dengan subtitle dan bilah kontrol yang melayang di bawah"></div>
+</section>
+
+<section class="bagian lebar" id="fitur">
+ <div class="dua">
+  <div><h2>Subtitle Inggris jadi Indonesia, di komputermu sendiri</h2>
+   <p>Tekan <code>Shift+J</code>. Kamusnya sudah ikut di dalam ZENPLAY, jadi tidak ada yang dikirim ke internet. Subtitle 1.500 baris selesai sekitar 6 detik di Core i5-10500.</p>
+   <p class="pudar">Bisa sekaligus satu folder. Terjemahan mesin tetap ada janggalnya, terutama di kalimat panjang dan permainan kata.</p></div>
+  <div class="jendela"><img src="gambar/baca.webp" loading="lazy" width="1920" height="1080" alt="Panel teks subtitle berisi percakapan yang sudah diterjemahkan ke bahasa Indonesia"></div>
+ </div>
+ <div class="dua balik">
+  <div><h2>Cari dialog di semua filmmu</h2>
+   <p>Ingat kalimatnya, lupa filmnya? Tekan <code>Ctrl+/</code>, tulis sepotong dialognya, lalu ZENPLAY langsung memutar adegannya.</p>
+   <p class="pudar">Membaca subtitle di samping film dan di dalam MKV, dari folder yang kamu tambahkan.</p></div>
+  <div class="jendela"><img src="gambar/kalimat.webp" loading="lazy" width="1920" height="1080" alt="Pencarian kata city menemukan lima baris dialog dari beberapa episode, lengkap dengan menitnya"></div>
+ </div>
+ <div class="dua">
+  <div><h2>Belajar bahasa sambil menonton</h2>
+   <p>Tekan <code>D</code> untuk menjeda dan membuka kalimat yang sedang tampil. Pilih satu kata untuk melihat artinya, simpan, lalu latih lagi nanti.</p>
+   <p class="pudar">Kamus arti kata ditambahkan sendiri dari file milikmu.</p></div>
+  <div class="jendela"><img src="gambar/kata.webp" loading="lazy" width="1920" height="1080" alt="Kartu arti kata secrets, rahasia, di atas video danau di malam hari"></div>
+ </div>
+</section>
+
+<section class="gelap"><div class="bagian lebar">
+ <div class="kepala"><h2>Gelap untuk malam, terang untuk siang</h2><p>Mengikuti Windows atau desktopmu, atau pilih sendiri. Geser untuk membandingkan.</p></div>
+ <div class="jendela warna" id="warna"><img src="gambar/suara-gelap.webp" loading="lazy" width="1920" height="1080" alt="Panel suara dan equalizer dalam mode gelap"><img class="terang" src="gambar/suara-terang.webp" loading="lazy" width="1920" height="1080" alt="Panel yang sama dalam mode terang"></div>
+ <input class="geser" id="geser" type="range" min="0" max="100" value="50" aria-label="Batas antara mode gelap dan terang">
+</div></section>
+
+<section class="bagian lebar">
+ <div class="kepala"><h2>Kecil di layar, lengkap di dalam</h2></div>
+ <ul class="isi">
+  <li><h3>Hampir semua format</h3><p>MKV, MP4, HEVC, AV1, HDR10, dan Dolby Vision. Sudah diuji sampai 8K.</p></li>
+  <li><h3>Lewati pembuka</h3><p>Tombolnya muncul saat lagu pembuka atau penutup mulai. Tekan <code>K</code>.</p></li>
+  <li><h3>Pustaka serial</h3><p>Episode dikenali dari nama filenya, dan dilanjutkan dari tempat terakhir.</p></li>
+  <li><h3>HP jadi remote</h3><p>Pindai kodenya, lalu atur film dari kasur. Cukup di Wi-Fi yang sama.</p></li>
+  <li><h3>Dialog lebih jelas</h3><p>Suara orang dinaikkan dan ledakan diredam. Ada equalizer sepuluh pita juga.</p></li>
+  <li><h3>Mode malam</h3><p>Gambar dihangatkan dan diredupkan, bisa menyala sendiri dari pukul 18.00 sampai 06.00.</p></li>
+  <li><h3>Subtitle bisa disunting</h3><p>Geser waktunya, ubah tulisannya, dan lihat hasilnya langsung di video.</p></li>
+  <li><h3>Lanjut di komputer lain</h3><p>Lewat folder bersama milikmu sendiri, tanpa akun.</p></li>
+  <li><h3>Pindah dari PotPlayer</h3><p>Daftar putar dan bookmark lamamu bisa dibuka di sini.</p></li>
+ </ul>
+</section>
+
+<section class="gelap" id="banding"><div class="bagian lebar">
+ <div class="kepala"><h2>Memori 4K sepertiga PotPlayer</h2><p>Diukur bergantian di satu komputer, dan akselerasi kartu grafis PotPlayer dinyalakan supaya adil. Makin pendek makin baik.</p></div>
+ <div class="ukur duakol" id="ukur"></div>
+ <p class="kaki">Diukur 25 Desember 2026: ZENPLAY 0.3.0 dan PotPlayer 26.10.21, Core i5-10500, GTX 1650 SUPER, Windows 11, video uji H.264 1080p dan HEVC 10-bit 4K tanpa suara. Jendela PotPlayer sedikit lebih besar saat diukur. Hasil di komputermu bisa berbeda.</p>
+
+ <h2 style="margin:clamp(64px,8vw,104px) 0 26px">Pilih yang cocok untukmu</h2>
+ <table><thead><tr><th></th><th>ZENPLAY</th><th>PotPlayer</th><th>VLC</th></tr></thead><tbody id="tabel"></tbody></table>
+ <p class="kaki">Keadaan per Desember 2026. PotPlayer dan VLC adalah milik pembuatnya masing-masing, dan tidak terkait dengan ZENPLAY.</p>
+</div></section>
+
+<section class="unduh" id="unduh"><div class="bagian lebar">
+ <div class="kepala"><h2>Unduh ZENPLAY</h2></div>
+ <div class="pilihan">
+  <div><h3>Windows</h3><p>Windows 10 dan 11, 64-bit. Dipasang tanpa hak administrator, dan versi lama langsung diperbarui.</p><a class="tombol" href="https://github.com/AuraXaviera/ZENPLAY/releases/latest/download/ZENPLAY-Pemasang.exe">Unduh pemasang</a></div>
+  <div><h3>Windows portabel</h3><p>Untuk flashdisk. Ekstrak lalu jalankan, dan semua pengaturannya ikut di folder yang sama.</p><a class="tombol" href="https://github.com/AuraXaviera/ZENPLAY/releases/latest/download/ZENPLAY-Portabel.zip">Unduh ZIP</a></div>
+  <div><h3>Linux</h3><p>Ubuntu 26.04, Intel atau AMD 64-bit. Ekstrak, buka terminal di foldernya, lalu jalankan <code>bash pasang.sh</code>.</p><a class="tombol" href="https://github.com/AuraXaviera/ZENPLAY/releases/latest/download/ZENPLAY-Linux.zip">Unduh ZIP</a></div>
+ </div>
+</div></section>
+
+<section class="bagian lebar" id="tanya">
+ <div class="kepala"><h2>Tanya jawab</h2></div>
+ <details><summary>Kenapa Windows memberi peringatan saat memasang?</summary><p>Pemasangnya belum memakai tanda tangan digital berbayar, jadi Windows belum mengenal pembuatnya. Bila kamu mengunduhnya dari halaman ini, pilih "Info selengkapnya", lalu "Tetap jalankan". Sidik SHA-256 tiap berkas ada di halaman rilis untuk dicocokkan.</p></details>
+ <details><summary>Apakah ZENPLAY mengirim data?</summary><p>Tidak ada iklan dan tidak ada data penggunaan yang dikirim. Internet hanya dipakai saat kamu memintanya, misalnya membuka alamat video, mencari subtitle, atau memeriksa versi baru.</p></details>
+ <details><summary>Bagaimana cara memperbarui?</summary><p>Buka Pengaturan dengan <code>F5</code>, lalu Tentang, dan tekan "Cek" di baris Pembaruan. Bila ada versi baru, tombolnya membuka halaman unduhannya.</p></details>
+ <details><summary>Apakah gratis?</summary><p>Ya. ZENPLAY perangkat lunak bebas berlisensi GPL-3.0. Kode sumbernya ikut di dalam setiap paket.</p></details>
+ <details><summary>Ada versi Mac atau HP?</summary><p>Belum ada. Untuk sekarang hanya Windows dan Ubuntu.</p></details>
+</section>
+</main>
+
+<footer><div class="lebar">
+ <a href="https://github.com/AuraXaviera/ZENPLAY/releases">Semua versi</a><a href="https://github.com/AuraXaviera/ZENPLAY/issues">Laporkan masalah</a><a href="https://github.com/AuraXaviera">AuraXaviera di GitHub</a>
+ <p>© 2026 AuraXaviera. GPL-3.0. Dibuat dengan mpv dan FFmpeg; kamus terjemahannya dari Mozilla. Film di gambar adalah ilustrasi buatan sendiri.</p>
+</div></footer>
+
+<script>{
+const ukuran=[
+ ["Memori saat memutar 4K",[["ZENPLAY",149,"143 sampai 155 MB"],["PotPlayer",441,"435 sampai 447 MB"]]],
+ ["Memori saat memutar 1080p",[["ZENPLAY",55,"55 MB"],["PotPlayer",112,"112 MB"]]],
+ ["Memori kartu grafis saat 4K",[["ZENPLAY",395,"395 MB"],["PotPlayer",640,"640 MB"]]],
+ ["Sampai gambar pertama tampil",[["ZENPLAY",.44,"0,44 detik"],["PotPlayer",1.8,"1,8 detik"]]],
+ ["Beban satu inti prosesor saat 4K",[["ZENPLAY",6,"6%"],["PotPlayer",7.5,"5 sampai 10%"]]],
+ ["Beban satu inti prosesor saat 1080p",[["ZENPLAY",5.4,"5,4%"],["PotPlayer",3.6,"3,4 sampai 3,8%"]]]];
+document.getElementById("ukur").innerHTML=ukuran.map(([n,b])=>{const m=Math.max(...b.map(x=>x[1]));return `<div><h3>${n}</h3>${b.map(([s,v,t],i)=>`<div class="batang${i?"":" kita"}"><span>${s}</span><div><i style="--n:${(v/m*.82).toFixed(3)}"></i>${t}</div></div>`).join("")}</div>`}).join("");
+const pemutar=["ZENPLAY","PotPlayer","VLC"],baris=[
+ ["Harga","Gratis","Gratis","Gratis"],
+ ["Windows","Ya, 10 dan 11","Ya","Ya"],
+ ["Linux","Ya, Ubuntu 26.04","Tidak","Ya, banyak distro"],
+ ["Mac, Android, iOS","Tidak","Tidak","Ya"],
+ ["Lisensi terbuka","Ya, GPL-3.0","Tidak","Ya"],
+ ["Terjemahan subtitle","Inggris ke Indonesia, sudah ikut, tanpa internet","Banyak bahasa, lewat layanan online atau model yang dipasang sendiri","Masih dikembangkan"],
+ ["Bahasa tampilan","Indonesia","Banyak","Banyak"],
+ ["Skin dan pengaya","Tidak ada","Banyak","Banyak"]];
+document.getElementById("tabel").innerHTML=baris.map(([n,...v])=>`<tr><th scope="row">${n}</th>${v.map((x,i)=>`<td data-l="${pemutar[i]}">${x}</td>`).join("")}</tr>`).join("");
+const g=document.getElementById("geser");g.addEventListener("input",()=>document.getElementById("warna").style.setProperty("--batas",g.value+"%"));
+if(/Linux/.test(navigator.userAgent)&&!/Android/.test(navigator.userAgent)){const a=document.getElementById("utama"),b=document.getElementById("lain");[a.href,b.href]=[b.href,a.href];[a.textContent,b.textContent]=[b.textContent,a.textContent]}
+}</script>
+</body>
+</html>
