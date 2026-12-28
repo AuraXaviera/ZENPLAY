@@ -354,7 +354,7 @@ $(".pendek").addEventListener("click",e=>{if(e.target.closest("a"))$(".pendek").
  let a="utama",m="gelap";
  function tampil(){const id=a+"-"+m;let p=$(`[data-id="${id}"]`,layar);
   if(!p){p=$("picture",layar).cloneNode(true);p.dataset.id=id;p.classList.remove("tampak");const n="gambar/layar-"+id,i=$("img",p);$("source",p).srcset=n+"-hp.webp";i.srcset=`${n}-960.webp 960w, ${n}.webp 1920w`;i.src=n+".webp";i.removeAttribute("loading");layar.append(p)}
-  const i=$("img",p);i.alt="ZENPLAY, "+$(`[data-a="${a}"]`).textContent.toLowerCase()+", mode "+m;$("#jelas").textContent=ket[a];
+  const i=$("img",p);i.loading="eager";i.alt="ZENPLAY, "+$(`[data-a="${a}"]`).textContent.toLowerCase()+", mode "+m;$("#jelas").textContent=ket[a];
   (i.decode?i.decode():Promise.resolve()).catch(()=>{}).then(()=>{if(id==a+"-"+m)$$("picture",layar).forEach(x=>x.classList.toggle("tampak",x==p))});
   $$("#tampilan [data-a]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.a==a));$$("#tampilan [data-m]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m==m))}
  $$("#tampilan [data-a]").forEach(b=>b.onclick=()=>{a=b.dataset.a;tampil()});$$("#tampilan [data-m]").forEach(b=>b.onclick=()=>{m=b.dataset.m;tampil()});
