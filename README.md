@@ -24,6 +24,7 @@ Menerjemahkan subtitle Inggris ke Indonesia tanpa internet. Gratis, tanpa iklan,
 - **Lewati lagu pembuka dan penutup** dengan `K`.
 - **Pustaka serial** yang mengingat episode dan menit terakhir.
 - **HP jadi remote** lewat Wi-Fi yang sama.
+- **Bahasa Indonesia dan Inggris**, bisa diganti kapan saja di Pengaturan.
 - **Hampir semua format**, termasuk HEVC, AV1, HDR10, dan Dolby Vision. Sudah diuji sampai 8K.
 
 | Terjemahan di komputer sendiri | Cari dialog |
