@@ -1,5 +1,7 @@
 <div align="center">
 
+**Indonesia** · [English](README.en.md)
+
 <img src="ikon.svg" width="96" alt="">
 
 # ZENPLAY
@@ -46,7 +48,7 @@ Diukur bergantian di satu komputer, dengan akselerasi kartu grafis PotPlayer din
 | Beban satu inti prosesor saat 4K HDR | **8,2%** | 12,3% |
 | Beban satu inti prosesor saat 1080p | **2,9%** | 16,9% |
 
-<sub>28 Desember 2026, ZENPLAY 0.6.0 dan PotPlayer 26.10.21, Core i5-10500, GTX 1650 SUPER, Windows 11, video uji 60 fps tanpa suara, jendela sama besar, nilai tengah dari 4 sampai 8 putaran. Daftar putar PotPlayer terbuka seperti bawaannya, jadi videonya tampil lebih kecil. Hasil di komputermu bisa berbeda. Perbandingan fitur dengan VLC ada di [website](https://zenplay-app.github.io/#banding).</sub>
+<sub>28 Desember 2026, ZENPLAY 0.6.0 dan PotPlayer 26.10.21, Core i5-10500, GTX 1650 SUPER, Windows 11, video uji 60 fps tanpa suara, jendela sama besar, nilai tengah dari 4 sampai 8 putaran. Daftar putar PotPlayer terbuka seperti bawaannya, jadi videonya tampil lebih kecil. Hasil di komputermu bisa berbeda. Perbandingan fitur dengan VLC ada di [website](https://zenplay-app.github.io/#pilih).</sub>
 
 ## Memasang
 
