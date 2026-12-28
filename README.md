@@ -39,14 +39,14 @@ Diukur bergantian di satu komputer, dengan akselerasi kartu grafis PotPlayer din
 
 | | ZENPLAY | PotPlayer |
 |---|---|---|
-| Memori saat memutar 4K | **143 sampai 155 MB** | 435 sampai 447 MB |
-| Memori saat memutar 1080p | **55 MB** | 112 MB |
-| Memori kartu grafis saat 4K | **395 MB** | 640 MB |
-| Sampai gambar pertama tampil | **0,44 detik** | 1,8 detik |
-| Beban satu inti prosesor saat 4K | 6% | 5 sampai 10% |
-| Beban satu inti prosesor saat 1080p | 5,4% | **3,4 sampai 3,8%** |
+| Memori saat memutar 4K HDR | **80 MB** | 202 MB |
+| Memori saat memutar 1080p | **46 MB** | 66 MB |
+| Memori kartu grafis saat 4K HDR | **289 MB** | 648 MB |
+| Sampai gambar pertama tampil | **0,46 detik** | 1,9 detik |
+| Beban satu inti prosesor saat 4K HDR | **8,2%** | 12,3% |
+| Beban satu inti prosesor saat 1080p | **2,9%** | 16,9% |
 
-<sub>25 Desember 2026, ZENPLAY 0.3.0 dan PotPlayer 26.10.21, Core i5-10500, GTX 1650 SUPER, Windows 11, video uji tanpa suara. Jendela PotPlayer sedikit lebih besar saat diukur. Hasil di komputermu bisa berbeda. Perbandingan fitur dengan VLC ada di [website](https://auraxaviera.github.io/ZENPLAY/#banding).</sub>
+<sub>28 Desember 2026, ZENPLAY 0.6.0 dan PotPlayer 26.10.21, Core i5-10500, GTX 1650 SUPER, Windows 11, video uji 60 fps tanpa suara, jendela sama besar, nilai tengah dari 4 sampai 8 putaran. Daftar putar PotPlayer terbuka seperti bawaannya, jadi videonya tampil lebih kecil. Hasil di komputermu bisa berbeda. Perbandingan fitur dengan VLC ada di [website](https://auraxaviera.github.io/ZENPLAY/#banding).</sub>
 
 ## Memasang
 
