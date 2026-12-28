@@ -10,7 +10,7 @@ Menerjemahkan subtitle Inggris ke Indonesia tanpa internet. Gratis, tanpa iklan,
 [**Unduh untuk Windows**](https://github.com/AuraXaviera/ZENPLAY/releases/latest/download/ZENPLAY-Pemasang.exe) ·
 [Windows portabel](https://github.com/AuraXaviera/ZENPLAY/releases/latest/download/ZENPLAY-Portabel.zip) ·
 [Linux](https://github.com/AuraXaviera/ZENPLAY/releases/latest/download/ZENPLAY-Linux.zip) ·
-[Website](https://auraxaviera.github.io/ZENPLAY/)
+[Website](https://zenplay-app.github.io/)
 
 <img src="gambar/utama.webp" alt="ZENPLAY memutar film dengan subtitle dan bilah kontrol yang melayang">
 
@@ -46,7 +46,7 @@ Diukur bergantian di satu komputer, dengan akselerasi kartu grafis PotPlayer din
 | Beban satu inti prosesor saat 4K HDR | **8,2%** | 12,3% |
 | Beban satu inti prosesor saat 1080p | **2,9%** | 16,9% |
 
-<sub>28 Desember 2026, ZENPLAY 0.6.0 dan PotPlayer 26.10.21, Core i5-10500, GTX 1650 SUPER, Windows 11, video uji 60 fps tanpa suara, jendela sama besar, nilai tengah dari 4 sampai 8 putaran. Daftar putar PotPlayer terbuka seperti bawaannya, jadi videonya tampil lebih kecil. Hasil di komputermu bisa berbeda. Perbandingan fitur dengan VLC ada di [website](https://auraxaviera.github.io/ZENPLAY/#banding).</sub>
+<sub>28 Desember 2026, ZENPLAY 0.6.0 dan PotPlayer 26.10.21, Core i5-10500, GTX 1650 SUPER, Windows 11, video uji 60 fps tanpa suara, jendela sama besar, nilai tengah dari 4 sampai 8 putaran. Daftar putar PotPlayer terbuka seperti bawaannya, jadi videonya tampil lebih kecil. Hasil di komputermu bisa berbeda. Perbandingan fitur dengan VLC ada di [website](https://zenplay-app.github.io/#banding).</sub>
 
 ## Memasang
 
