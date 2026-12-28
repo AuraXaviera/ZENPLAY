@@ -26,8 +26,14 @@ Translates English subtitles to Indonesian without the internet. Free, no ads, n
 - **Skip intros and credits** with `K`.
 - **A series library** that remembers the episode and the minute you stopped at.
 - **Your phone as the remote** over the same Wi-Fi.
-- **Indonesian and English**, switchable at any time in Settings.
+- **Play on TV**: Chromecast, Google TV, Android TV, or a TV that supports DLNA, with ZENPLAY as the remote.
+- **Save clips** with `Ctrl+B` as MP4, GIF, or sound only, and **convert** your films.
+- **DVD, Blu-ray and audio CD**, from a disc, an ISO or its folder. Locked discs are not opened.
+- **Japanese, Korean and Chinese subtitles** become Indonesian or English, once their data is downloaded.
+- **Eight interface languages**: Indonesian, English, Malay, Spanish, Portuguese, Japanese, Korean and Chinese.
 - **Almost every format**, including HEVC, AV1, HDR10 and Dolby Vision. Tested up to 8K.
+
+<sub>"Play on TV" and disc playback have only been tested with simulated TVs and discs. If something looks wrong on yours, [report it](https://github.com/AuraXaviera/ZENPLAY/issues).</sub>
 
 | Translation on your own computer | Dialogue search |
 |---|---|

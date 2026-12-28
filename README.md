@@ -26,8 +26,14 @@ Menerjemahkan subtitle Inggris ke Indonesia tanpa internet. Gratis, tanpa iklan,
 - **Lewati lagu pembuka dan penutup** dengan `K`.
 - **Pustaka serial** yang mengingat episode dan menit terakhir.
 - **HP jadi remote** lewat Wi-Fi yang sama.
-- **Bahasa Indonesia dan Inggris**, bisa diganti kapan saja di Pengaturan.
+- **Putar di TV**: Chromecast, Google TV, Android TV, atau TV yang mengenal DLNA, dan ZENPLAY menjadi remotenya.
+- **Simpan klip** dengan `Ctrl+B` sebagai MP4, GIF, atau suaranya saja, dan **ubah format** filmmu.
+- **DVD, Blu-ray, dan CD audio**, dari cakram, ISO, atau foldernya. Cakram yang terkunci tidak dibuka.
+- **Subtitle Jepang, Korea, dan Mandarin** jadi Indonesia atau Inggris, sesudah kamusnya diunduh sekali.
+- **Delapan bahasa tampilan**: Indonesia, Inggris, Melayu, Spanyol, Portugis, Jepang, Korea, dan Mandarin.
 - **Hampir semua format**, termasuk HEVC, AV1, HDR10, dan Dolby Vision. Sudah diuji sampai 8K.
+
+<sub>"Putar di TV" dan pemutaran cakram baru diuji dengan TV dan cakram tiruan. Kalau ada yang aneh di tempatmu, [laporkan](https://github.com/AuraXaviera/ZENPLAY/issues).</sub>
 
 | Terjemahan di komputer sendiri | Cari dialog |
 |---|---|
