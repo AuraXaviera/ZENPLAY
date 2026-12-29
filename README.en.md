@@ -68,6 +68,17 @@ Measured in turns on one computer, with PotPlayer's graphics acceleration switch
 
 ## Licence
 
-GPL-3.0. ZENPLAY's source code comes inside every package: the `sumber` folder on Windows, and `..._sumber.tar.gz` in the Linux ZIP. Built with [mpv](https://mpv.io) and [FFmpeg](https://ffmpeg.org); the translation data is from [Mozilla](https://github.com/mozilla/translations). The films in the pictures are our own illustrations.
+ZENPLAY is free for personal use and other noncommercial purposes, under the [PolyForm Strict License 1.0.0 and its additional terms](LICENSE).
+
+| | |
+|---|---|
+| Using it at home, at school, or in a non-profit | Allowed, free |
+| Sharing the official download link | Always allowed |
+| Redistributing its files, selling it, changing it, or including it in another product | Needs written permission and a paid licence |
+| Using it for a business | Needs written permission and a paid licence |
+
+Want to use it for a business? [Ask here](https://github.com/AuraXaviera/ZENPLAY/issues). Version 0.8.0 and earlier stay under GPL-3.0.
+
+Built with [mpv](https://mpv.io) and [FFmpeg](https://ffmpeg.org) (LGPL 2.1; their source code is in every release). The translation data is from [Mozilla](https://github.com/mozilla/translations). The films in the pictures are our own illustrations.
 
 Found a problem? [Report it here](https://github.com/AuraXaviera/ZENPLAY/issues).

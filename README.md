@@ -68,6 +68,17 @@ Diukur bergantian di satu komputer, dengan akselerasi kartu grafis PotPlayer din
 
 ## Lisensi
 
-GPL-3.0. Kode sumber ZENPLAY ikut di dalam setiap paket: folder `sumber` di Windows, dan `..._sumber.tar.gz` di ZIP Linux. Dibuat dengan [mpv](https://mpv.io) dan [FFmpeg](https://ffmpeg.org); kamus terjemahannya dari [Mozilla](https://github.com/mozilla/translations). Film di gambar adalah ilustrasi buatan sendiri.
+ZENPLAY gratis untuk dipakai sendiri dan untuk keperluan nonkomersial, menurut [PolyForm Strict 1.0.0 dan ketentuan tambahannya](LICENSE).
+
+| | |
+|---|---|
+| Memakainya di rumah, sekolah, atau lembaga nirlaba | Boleh, gratis |
+| Membagikan tautan unduhan resminya | Selalu boleh |
+| Membagikan ulang berkasnya, menjualnya, mengubahnya, atau memasukkannya ke produk lain | Perlu izin tertulis dan lisensi berbayar |
+| Memakainya untuk usaha | Perlu izin tertulis dan lisensi berbayar |
+
+Mau memakainya untuk usaha? [Tanyakan di sini](https://github.com/AuraXaviera/ZENPLAY/issues). Versi 0.8.0 dan sebelumnya tetap berlisensi GPL-3.0.
+
+Dibuat dengan [mpv](https://mpv.io) dan [FFmpeg](https://ffmpeg.org) (LGPL 2.1; kode sumbernya ada di setiap rilis). Kamus terjemahannya dari [Mozilla](https://github.com/mozilla/translations). Film di gambar adalah ilustrasi buatan sendiri.
 
 Menemukan masalah? [Laporkan di sini](https://github.com/AuraXaviera/ZENPLAY/issues).
