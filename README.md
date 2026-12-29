@@ -30,7 +30,7 @@ Menerjemahkan subtitle Inggris ke Indonesia tanpa internet. Gratis, tanpa iklan,
 - **Simpan klip** dengan `Ctrl+B` sebagai MP4, GIF, atau suaranya saja, dan **ubah format** filmmu.
 - **DVD, Blu-ray, dan CD audio**, dari cakram, ISO, atau foldernya. Cakram yang terkunci tidak dibuka.
 - **Subtitle Jepang, Korea, dan Mandarin** jadi Indonesia atau Inggris, sesudah kamusnya diunduh sekali.
-- **Delapan bahasa tampilan**: Indonesia, Inggris, Melayu, Spanyol, Portugis, Jepang, Korea, dan Mandarin.
+- **123 bahasa tampilan**: delapan lengkap (Indonesia, Inggris, Melayu, Spanyol, Portugis, Jepang, Korea, dan Mandarin), dan 115 lainnya menu, tombol, dan pengaturan utamanya, termasuk Jawa, Jawa Surabaya, Sunda, Minangkabau, dan Bali. Selain Indonesia dan Inggris, terjemahannya dibantu mesin dan belum diperiksa penutur aslinya.
 - **Hampir semua format**, termasuk HEVC, AV1, HDR10, dan Dolby Vision. Sudah diuji sampai 8K.
 
 <sub>"Putar di TV" dan pemutaran cakram baru diuji dengan TV dan cakram tiruan. Kalau ada yang aneh di tempatmu, [laporkan](https://github.com/AuraXaviera/ZENPLAY/issues).</sub>

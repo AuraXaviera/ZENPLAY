@@ -30,7 +30,7 @@ Translates English subtitles to Indonesian without the internet. Free, no ads, n
 - **Save clips** with `Ctrl+B` as MP4, GIF, or sound only, and **convert** your films.
 - **DVD, Blu-ray and audio CD**, from a disc, an ISO or its folder. Locked discs are not opened.
 - **Japanese, Korean and Chinese subtitles** become Indonesian or English, once their data is downloaded.
-- **Eight interface languages**: Indonesian, English, Malay, Spanish, Portuguese, Japanese, Korean and Chinese.
+- **123 interface languages**: eight complete (Indonesian, English, Malay, Spanish, Portuguese, Japanese, Korean and Chinese), and 115 more with the main menus, buttons and settings, including Javanese, Surabaya Javanese, Sundanese, Minangkabau and Balinese. Except for Indonesian and English, the translations were made with the help of a machine and have not been checked by native speakers.
 - **Almost every format**, including HEVC, AV1, HDR10 and Dolby Vision. Tested up to 8K.
 
 <sub>"Play on TV" and disc playback have only been tested with simulated TVs and discs. If something looks wrong on yours, [report it](https://github.com/AuraXaviera/ZENPLAY/issues).</sub>
